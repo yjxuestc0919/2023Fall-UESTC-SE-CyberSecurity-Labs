@@ -1,3 +1,5 @@
+
+
 # 2023Fall-UESTC-SE-CyberSecurity-Labs
 
 💡 For Study Purpose Only
@@ -8,7 +10,7 @@
    
 - `Lab 02`
 1. Configure a wireless network attack environment, or alternatively, use the provided pcap file in the experiment.
-2. Capture wireless network handshake packets.
+2. Capture wireless network four-way handshake packets.
 3. Develop a program to crack the WPA-PSK passphrase, with no restrictions on programming language.
 
 - `Lab 03` 
